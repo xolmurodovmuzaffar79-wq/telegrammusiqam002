@@ -1,0 +1,5 @@
+aiogram
+shazamio
+yt-dlp
+requests
+aiohttp
